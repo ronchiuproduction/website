@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo | Ron Chiu Production</title>
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav aria-label="Site">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="videography.html">Video</a></li>
+        <li><a href="gastronomy.html" class="active">Photo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="photo-page">
+    <div class="photo-stage">
+      <aside class="photo-sidebar" id="photoSidebar" aria-label="Photo thumbnails"></aside>
+      <div class="photo-main">
+        <button class="photo-nav-prev" id="prevBtn" style="position:absolute;left:4px;top:50%;transform:translateY(-50%);font-size:32px;color:#999;padding:12px;z-index:3;" aria-label="Previous photo">‹</button>
+        <img id="photoMain" src="assets/gallery/photo-01.jpg" alt="">
+      </div>
+      <div class="photo-nav">
+        <button id="nextBtn" aria-label="Next photo">›</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <ul class="social-bar">
+        <li><a href="https://www.facebook.com/ronchiuproduction/" target="_blank" rel="noopener" aria-label="Facebook"><img src="assets/icons/facebook.png" alt="Facebook"></a></li>
+        <li><a href="https://www.instagram.com/ronchiuproduction" target="_blank" rel="noopener" aria-label="Instagram"><img src="assets/icons/instagram.png" alt="Instagram"></a></li>
+      </ul>
+      <p>Email: <a href="mailto:project@ronchiuproduction.com">project@ronchiuproduction.com</a></p>
+      <p class="copyright">Copyright © 2023 RON CHIU PRODUCTION LTD. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/gallery.js"></script>
+</body>
+</html>
